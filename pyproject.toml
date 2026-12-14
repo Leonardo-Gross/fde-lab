@@ -1,7 +1,7 @@
 [project]
 name = "fde-lab"
 version = "0.1.0"
-description = "Add your description here"
+description = "Learning lab for AI engineering: Python, LLM APIs, RAG, evals and production."
 readme = "README.md"
 authors = [
     { name = "Leonaro-Gross", email = "leogrossms@gmail.com" }
